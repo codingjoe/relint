@@ -54,7 +54,7 @@ relint --code-padding 4 FILE ...
 1. Determine the scope of files the user wants to lint. If none are given, ask which files or globs to lint. Do NOT lint the entire repo by default — relint takes explicit file paths, not globs.
 1. Locate the relint config. Default to `.relint.yml` in the working directory; use `-c` if the user specifies a different file. If no config exists, tell the user and offer to create one (see the `write-rule` skill).
 1. Run relint via the Bash tool, passing the config and target files.
-1. Report the results clearly: list each match with its rule name, file, line number, and hint. If relint exits non-zero, point out which rules errored vs. warned.
+1. Report each match with its rule name, file, line number, and hint. If relint exits non-zero, point out which rules errored vs. warned.
 1. If running in a CI/GitHub Actions context, note that relint emits `::error`/`::warning` annotations automatically when `GITHUB_ACTIONS=true`.
 
 ## pre-commit integration
