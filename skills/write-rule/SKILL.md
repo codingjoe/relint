@@ -27,7 +27,7 @@ Each config is a YAML **list of rules**. Each rule supports:
 1. **Find the config.** Default to `.relint.yml` in the project root. If it doesn't exist, create it (initialize as a list). If the user names another file, use `-c` when validating.
 1. **Author the rule.** Write a `pattern` that matches the undesirable code. Be specific to avoid false positives. Add a clear `hint` explaining the fix, and a `filePattern` to scope it.
 1. **Quote carefully.** Wrap `pattern` and `filePattern` in single quotes when they contain YAML-significant characters. Use the literal block scalar `|` for multi-line `hint`s.
-1. **Validate.** After writing, run relint on a file known to match and a file known to pass, and confirm the exit code/behavior is as expected. Always verify before finishing.
+1. **Validate.** After writing, run relint on a file that should match the rule and a file that should produce no matches, and confirm the exit code and behavior are as expected. Always verify before finishing.
 1. **Confirm.** Show the user the final rule and the validation results.
 
 ## Writing good patterns
@@ -111,5 +111,5 @@ Real-world rules to inspire and adapt. The full collection lives in `COOKBOOK.md
 
 - Forgetting that `filePattern` is matched against the **full path**, not the basename.
 - Using unquoted patterns that break YAML parsing (e.g. patterns starting with `!` or containing `: `).
-- Writing overly broad patterns that lint valid code as violations.
+- Writing overly broad patterns that flag compliant code as violations.
 - Not validating the rule against real files after writing it.

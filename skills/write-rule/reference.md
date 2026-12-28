@@ -44,5 +44,5 @@ Each rule is a mapping with the following keys:
 After writing a rule, always validate it:
 
 1. Ensure the config is valid YAML and parses as a list (reLint expects a top-level list of rules).
-1. Run relint against a sample file that is known to match, and one that is known to pass, to confirm the rule behaves as intended.
+1. Run relint against a sample file expected to match the rule, and one expected to produce no matches, to confirm the rule behaves as intended.
 1. Check the exit code: errors cause a non-zero exit, warnings do not (unless `-W`/`--fail-warnings` is passed).
