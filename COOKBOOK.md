@@ -92,7 +92,7 @@ A collection of recipes for reLint. Please feel free to contribute!
   filePattern: '.*\/test_.*\.py'
   hint: |
     Please use baker recipes instead of `baker.make` or `baker.prepare`.
-    This allows us to easily create complex objects with a single line of code.
+    This allows us to create complex objects with a single line of code.
 ```
 
 # HTML
